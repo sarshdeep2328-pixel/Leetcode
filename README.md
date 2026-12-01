@@ -6,6 +6,7 @@
 | ------- |
 | [0283-move-zeroes](https://github.com/sarshdeep2328-pixel/Leetcode/tree/master/0283-move-zeroes) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/sarshdeep2328-pixel/Leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1929-concatenation-of-array](https://github.com/sarshdeep2328-pixel/Leetcode/tree/master/1929-concatenation-of-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -23,6 +24,7 @@
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/sarshdeep2328-pixel/Leetcode/tree/master/0412-fizz-buzz) |
+| [1929-concatenation-of-array](https://github.com/sarshdeep2328-pixel/Leetcode/tree/master/1929-concatenation-of-array) |
 ## Hash Table
 |  |
 | ------- |
